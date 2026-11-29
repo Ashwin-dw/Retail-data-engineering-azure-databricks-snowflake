@@ -1,0 +1,9 @@
+.env
+*.pem
+*.key
+*.pfx
+secrets/
+.azure/
+.terraform/
+__pycache__/
+*.pyc
