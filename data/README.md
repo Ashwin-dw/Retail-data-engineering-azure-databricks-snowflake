@@ -1,0 +1,1 @@
+Contains sample retail datasets used in the Retail Data Engineering project, including customer, order, and product data. These datasets serve as source data for ingestion, transformation, data processing, and analytical workflows using Azure Data Factory, Azure Databricks, and Snowflake.
