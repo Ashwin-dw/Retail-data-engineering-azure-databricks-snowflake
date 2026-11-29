@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price,is_active,updated_at
+P100,Wireless Mouse,Electronics,799.00,true,2025-01-03 10:00:00
+P101,USB-C Hub,Electronics,1499.00,true,2025-01-03 10:05:00
+P102,Office Chair,Furniture,6499.00,true,2025-01-04 14:00:00
+P103,Notebook Pack,Stationery,199.00,true,2025-01-04 15:00:00
+P104,Desk Lamp,Home,1199.00,false,2025-01-05 09:00:00

@@ -1,0 +1,6 @@
+customer_id,customer_name,email,city,region,signup_date,updated_at
+C001,Aarav Mehta,aarav@example.test,Mumbai,West,2023-02-12,2025-01-04 10:15:00
+C002,Diya Sharma,diya@example.test,Delhi,North,2023-04-20,2025-01-05 09:30:00
+C003,Rohan Iyer,rohan@example.test,Bengaluru,South,2023-06-02,2025-01-05 11:45:00
+C004,Anaya Rao,anaya@example.test,Hyderabad,South,2023-08-18,2025-01-06 08:20:00
+C005,Kabir Singh,kabir@example.test,Jaipur,North,2024-01-10,2025-01-06 12:00:00
