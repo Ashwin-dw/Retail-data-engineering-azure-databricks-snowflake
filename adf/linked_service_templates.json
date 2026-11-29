@@ -1,0 +1,7 @@
+{
+  "note": "Documentation template only. Configure linked services in Azure Data Factory; never store secrets in Git.",
+  "linkedServices": [
+    { "name": "LS_ADLS_Gen2", "type": "AzureBlobFS", "authentication": "ManagedIdentity", "url": "https://<storage-account>.dfs.core.windows.net" },
+    { "name": "LS_Source", "type": "DelimitedText-or-supported-source", "authentication": "Configure according to source system" }
+  ]
+}

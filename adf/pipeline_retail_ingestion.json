@@ -1,0 +1,38 @@
+{
+  "name": "PL_Retail_Ingestion",
+  "properties": {
+    "description": "Template pipeline: copy source extracts into ADLS Gen2 landing zone.",
+    "parameters": {
+      "sourceFolder": { "type": "string", "defaultValue": "source" },
+      "landingFolder": { "type": "string", "defaultValue": "landing/retail" },
+      "runDate": { "type": "string", "defaultValue": "@formatDateTime(utcNow(),'yyyy-MM-dd')" }
+    },
+    "activities": [
+      {
+        "name": "Copy_Customers",
+        "type": "Copy",
+        "dependsOn": [],
+        "inputs": [{ "referenceName": "DS_Customers_CSV", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "DS_ADLS_Customers_Landing", "type": "DatasetReference" }],
+        "typeProperties": { "source": { "type": "DelimitedTextSource" }, "sink": { "type": "DelimitedTextSink" } }
+      },
+      {
+        "name": "Copy_Products",
+        "type": "Copy",
+        "dependsOn": [],
+        "inputs": [{ "referenceName": "DS_Products_CSV", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "DS_ADLS_Products_Landing", "type": "DatasetReference" }],
+        "typeProperties": { "source": { "type": "DelimitedTextSource" }, "sink": { "type": "DelimitedTextSink" } }
+      },
+      {
+        "name": "Copy_Orders",
+        "type": "Copy",
+        "dependsOn": [],
+        "inputs": [{ "referenceName": "DS_Orders_CSV", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "DS_ADLS_Orders_Landing", "type": "DatasetReference" }],
+        "typeProperties": { "source": { "type": "DelimitedTextSource" }, "sink": { "type": "DelimitedTextSink" } }
+      }
+    ],
+    "annotations": ["portfolio-template", "synthetic-data"]
+  }
+}
