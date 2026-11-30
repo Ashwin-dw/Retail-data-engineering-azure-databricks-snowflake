@@ -70,7 +70,4 @@ The SQL scripts create a database/schema and example tables, then provide `COPY 
 
 ## Running status
 
-This repository is intended for **code review and portfolio demonstration only**. It has not been deployed or run against live Azure, Databricks or Snowflake services. Cloud deployment requires environment-specific resources, permissions, linked services, stages and secrets.
-
-
 "I created a retail data engineering portfolio pipeline that models ingestion from source CSV extracts into ADLS Gen2 using Azure Data Factory. I used PySpark transformations in Databricks to validate and clean customer, product and order data, create curated sales outputs, and prepare them for Snowflake analytics. I also included SQL-based data quality checks for duplicates, null keys, referential integrity and revenue reconciliation. The repository uses synthetic data and contains deployment templates rather than live company infrastructure."
